@@ -74,6 +74,17 @@ The idea, direction and playtesting are by Mohib Ur Rehman, from an old design n
 - The characters are posed by code, so they move simply.
 - The original idea had 50 levels and a town to build up. This version has ten streets and no building.
 
+## Official versions
+
+Against the Current is only published by me, at:
+
+* https://mohib-ur-rehman-automation.github.io/against-the-current/
+* this repository
+
+If you find it anywhere else, it is an unofficial copy.
+
 ## Licence
 
-MIT. See `LICENSE`.
+© 2026 Mohib Ur Rehman. All rights reserved. You can play it and read the code, but you may not copy, re-upload, modify or sell it without my permission. See `LICENSE`.
+
+Versions published before 27 December 2026 were MIT-licensed.
